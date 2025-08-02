@@ -1,4 +1,13 @@
 {
   "name": "react-lib",
-  "version": "0.0.0"
+  "version": "0.0.0",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "pack": "pnpm pack --pack-destination ./release"
+  },
+  "exports": {
+    "./*": "./dist/*.js"
+  }
 }

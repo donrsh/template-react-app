@@ -9,7 +9,10 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "change": "npx changeset",
-    "release": "npx changeset version"
+    "release": "npx changeset version && pnpm run lib:release",
+    "lib:build": "tsc -p tsconfig.lib.json",
+    "lib:pack": "cd src/libs && pnpm run pack",
+    "lib:release": "pnpm run lib:build && pnpm run lib:pack"
   },
   "dependencies": {
     "@auth0/auth0-react": "^2.4.0",
