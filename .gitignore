@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 src/libs/dist
+*storybook.log
+storybook-static
