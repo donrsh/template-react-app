@@ -22,12 +22,13 @@
     "noUncheckedSideEffectImports": true,
 
     "declaration": true,
-    "outDir": "src/libs/dist",
+    "outDir": "src/$libs/dist",
 
     "baseUrl": ".",
     "paths": {
-      "~libs/*": ["./src/libs/*"]
+      "$libs/*": ["./src/$libs/*"]
     }
   },
-  "include": ["src/libs"]
+  "include": ["src/$libs"],
+  "exclude": ["src/$libs/dist", "src/$libs/release", "src/$libs/stories"]
 }

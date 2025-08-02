@@ -11,7 +11,7 @@
     "change": "npx changeset",
     "release": "npx changeset version && pnpm run lib:release",
     "lib:build": "tsc -p tsconfig.lib.json",
-    "lib:pack": "cd src/libs && pnpm run pack",
+    "lib:pack": "cd src/\\$libs && pnpm run pack",
     "lib:release": "pnpm run lib:build && pnpm run lib:pack",
     "storybook": "storybook dev -p 2345",
     "build-storybook": "storybook build"

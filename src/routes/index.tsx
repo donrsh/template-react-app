@@ -1,7 +1,7 @@
 import { createBrowserRouter, type RouteObject } from "react-router";
 import HomePage from "~/pages/$index";
 import RootLayout from "~/pages/layout";
-import PageNotFound from "~/libs/components/PageNotFound";
+import PageNotFound from "$libs/components/PageNotFound";
 
 const routes: RouteObject[] = [
   {

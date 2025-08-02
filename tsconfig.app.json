@@ -26,7 +26,7 @@
     "baseUrl": ".",
     "paths": {
       "~/*": ["./src/*"],
-      "~libs/*": ["./src/libs/*"]
+      "$libs/*": ["./src/$libs/*"]
     }
   },
   "include": ["src"]

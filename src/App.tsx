@@ -1,7 +1,7 @@
 import { RouterProvider } from "react-router";
 import router from "~/routes";
 import { ThemeProvider } from "@mui/material";
-import theme from "~/libs/mui/theme";
+import theme from "$libs/mui/theme";
 import { CssBaseline } from "@mui/material";
 import { Auth0Provider } from "@auth0/auth0-react";
 import "@fontsource/geist-sans/400.css";
